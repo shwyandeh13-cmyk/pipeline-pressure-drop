@@ -46,7 +46,7 @@ Crude oil flows from a wellhead through a 15 km steel pipeline to a separator lo
 
 **Conclusion:** the wellhead pressure is not enough. A booster pump must add about **3.18 bar**, a hydraulic power of about **6.4 kW** (before pump efficiency).
 
-![Pressure at separator vs flow rate](pressure_vs_flow.png)
+![Pressure at separator vs flow rate](pressure_vs_flow.jpg)
 
 Without a pump, the line can deliver at most about **0.0177 m³/s** while keeping 10 bar at the separator. Friction dominates the losses, so pressure drops quickly as flow increases.
 
